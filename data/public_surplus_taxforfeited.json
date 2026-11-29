@@ -382,7 +382,7 @@
     "date_closes": "Nov 30, 2026 09:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 9316.39,
+      "current_bid": 17100.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
