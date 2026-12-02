@@ -1,5 +1,37 @@
 [
   {
+    "mortgagor_name": "Steven B. Law and Patricia Law, husband and wife",
+    "mortgage_amount": 190000.0,
+    "property_address_raw": "20155 County Road 117 Rogers",
+    "house_number": "20155",
+    "street_name": "County Road 117 Rogers",
+    "street_suffix": null,
+    "street_direction": "",
+    "city": null,
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": "02/02/2027",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4236253",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Samuel R. Smith and Rachel P. Smith, husband and wife",
+    "mortgage_amount": 265010.0,
+    "property_address_raw": "6815 Dudley Ave N Crystal",
+    "house_number": "6815",
+    "street_name": "Dudley",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Crystal",
+    "zip": null,
+    "county": null,
+    "auction_date": "01/08/2027",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235827",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Keflejesus Tesemma and Tameka Tesemma spouses married to each other",
     "mortgage_amount": 202400.0,
     "property_address_raw": "4851 Aldrich Ave N Minneapolis",
@@ -480,6 +512,22 @@
     "matched_executed_by_format": false
   },
   {
+    "mortgagor_name": "Kelliann H. Woods, a single woman",
+    "mortgage_amount": 221306.0,
+    "property_address_raw": "3815 N 27th Ave Robbinsdale",
+    "house_number": "3815",
+    "street_name": "27th",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Robbinsdale",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235858",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Cams Property Holdings LLC",
     "mortgage_amount": 182000.0,
     "property_address_raw": "8517 63rd Ave N Brooklyn Park",
@@ -622,6 +670,22 @@
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4231038",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Piper Real Estate Company LLC",
+    "mortgage_amount": 354500.0,
+    "property_address_raw": "1305 7th St W Saint Paul",
+    "house_number": "1305",
+    "street_name": "7th",
+    "street_suffix": "St",
+    "street_direction": "W",
+    "city": "Saint Paul",
+    "zip": null,
+    "county": "Ramsey",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4228669",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
   },
   {
     "mortgagor_name": "Piper Real Estate Company LLC",
