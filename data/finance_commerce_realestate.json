@@ -720,6 +720,22 @@
     "matched_executed_by_format": true
   },
   {
+    "mortgagor_name": "Nu Way Missionary Baptist Church Inc.",
+    "mortgage_amount": 240000.0,
+    "property_address_raw": "1530 Russell Ave N Minneapolis",
+    "house_number": "1530",
+    "street_name": "Russell",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Minneapolis",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4227368",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
+  },
+  {
     "mortgagor_name": "James Egan and Roxanne Egan, husband and wife",
     "mortgage_amount": 304000.0,
     "property_address_raw": "8324 33rd Pl N New Hope",
