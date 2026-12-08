@@ -1,50 +1,5 @@
 [
   {
-    "id": "publicsurplus-4134877",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Morrison",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": "47.0277.000",
-    "coordinates": {
-      "lat": 46.020484,
-      "lng": -94.266619,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4134877",
-    "date_listed": "Nov 23, 2026 06:43 AM MST",
-    "date_closes": "Dec 7, 2026 01:00 PM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 6755.0,
-      "minimum_bid": null,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": null,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "no_match"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Morrison County Tax Forfeiture Parcel 47.0277.000",
-      "description_text": "Description Condition: UNKNOWN Parcel Number : 47.0277.000 Location : City of Upsala Legal : LOT 012 BLOCK 004 NELSON'S FIRST ADD State Deed Application Fee : $25.00 Recording Fee : $92.00, as set by the County Recorder, for the recording of the state deed and the Auditor\u2019s Certificate of Purchase of Tax Forfeited Land. If there is a well on the property, it is an additional $50.00 for well disclosure. Deed Tax : 0.0033 times the purchase price or $1.65 minimum, whichever is greater State Assurance Fee : 3% of total sale price of land and structures. This percentage is state mandated and goes into the State\u2019s General Fund. Buyer Premium : 5% of total sale price of land and structures. This percentage goes to Public Surplus as a Buyer\u2019s Fee. *CONTACT THE MORRISON COUNTY RECORDER\u2019S OFFICE OR A TITLE COMPANY FOR ANY LIEN/TITLE RELATED QUESTIONS. *DO NOT PAY FROM THE PUBLIC SURPLUS WINNING NOTIFICATION. THE MORRISON COUNTY AUDITOR/TREASURER DEPARTMENT WILL CALCULATE AND EMAIL THE WINNING BIDDER A NOTICE OF AWARD INCLUDING THE FINAL AMOUNT DUE. *SPECIAL ASSESSMENTS CANCELLED AT TIME OF FORFEITURE MAY BE REASSESSED BY THE MUNICIPALITY. CONTACT THE CITY OF UPSALA FOR MORE INFORMATION. Pictures Computer Translation: [\n\t\t\t\tHide | Show ] Loading..."
-    }
-  },
-  {
     "id": "publicsurplus-4111168",
     "source": "public_surplus",
     "state": "MN",
@@ -424,7 +379,7 @@
     "date_closes": "Dec 9, 2026 03:30 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 15699.0,
+      "current_bid": 17100.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -514,7 +469,7 @@
     "date_closes": "Dec 12, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 25200.0,
+      "current_bid": 27600.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1392,6 +1347,96 @@
     }
   },
   {
+    "id": "publicsurplus-4138946",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Le Sueur",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.373421,
+      "lng": -93.730106,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138946",
+    "date_listed": "Dec 7, 2026 07:59 AM MST",
+    "date_closes": "Dec 17, 2026 08:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 1000.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "Tax Forfeit Auction - Le Sueur County 21.474.0030",
+      "description_text": "Description Condition: UNKNOWN Condition: BARE LAND Parcel Number: 21.474.0030 STATE OF MINNESTOA TAX-FORFETED PROPERTY, MANAGED BY LE SUEUR COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES, GUARANTEES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND.\u00a0 LE SUEUR COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENTS(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Le Sueur County Online Land Sales: Standard Disclaimer and Le Sueur County Terms and Conditions.\u00a0 The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid.\u00a0 A winning bid by a qualified buyer constitutes a legally binding contract. GENERAL DESCRIPTION Location: City of Le Sueur Parcel: 21.474.0030 Address: unassigned South 4th St, Le Sueur, MN 56058 Legal: Edberg Addition, Outlot A PAYMENT TERMS \u2013 AMOUNT(S) DUE UPON SALE Full Payment: Full payment of the total sale value. State Assurance Fee: 3% of total sale price of land and structures. This percentage is state mandated and goes into the State\u2019s General Fund to cover losses in the event that the state has to defend its right to forfeit land. Assessments: Check with the city or township clerk and county for any additional assessments that existed prior to forfeiture, which may be re-assessed by the municipality.\u00a0 Note - this parcel had no assessments at time of forfeiture. Recording Fee: $46.00 or as set by the Le Sueur County Recorder.\u00a0 If there is a well on the property, it is an additional $50.00 for well disclosure. Deed Fee: $25.00 Deed Tax: 0.0033 multiplied by the purchase price o"
+    }
+  },
+  {
+    "id": "publicsurplus-4140842",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Le Sueur",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.373421,
+      "lng": -93.730106,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4140842",
+    "date_listed": "Dec 7, 2026 07:59 AM MST",
+    "date_closes": "Dec 17, 2026 08:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 67600.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "Tax Forfeit Auction - Le Sueur County 21.800.2780",
+      "description_text": "Description Condition: UNKNOWN Condition: unknown Parcel Number: 21.800.2780 STATE OF MINNESTOA TAX-FORFETED PROPERTY, MANAGED BY LE SUEUR COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES, GUARANTEES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND.\u00a0 LE SUEUR COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENTS(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Le Sueur County Online Land Sales: Standard Disclaimer and Le Sueur County Terms and Conditions.\u00a0 The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid.\u00a0 A winning bid by a qualified buyer constitutes a legally binding contract. GENERAL DESCRIPTION Location: City of Le Sueur Parcel: 21.800.2780 Address: 209 Main St S, Le Sueur, MN 56058 Legal: Lot 11, Block 33, Town of Le Sueur PAYMENT TERMS \u2013 AMOUNT(S) DUE UPON SALE Full Payment: Full payment of the total sale value. State Assurance Fee: 3% of total sale price of land and structures. This percentage is state mandated and goes into the State\u2019s General Fund to cover losses in the event that the state has to defend its right to forfeit land. Assessments: Check with the city or township clerk and county for any additional assessments that existed prior to forfeiture, which may be re-assessed by the municipality.\u00a0 Note - this parcel had assessments canceled at the time of forfeiture. Recording Fee: $46.00 or as set by the Le Sueur County Recorder.\u00a0 If there is a well on the property, it is an additional $50.00 for well disclosure. Deed Fee: $25.00 Deed Tax: 0.0033 multiplied by the purchase "
+    }
+  },
+  {
     "id": "publicsurplus-4139912",
     "source": "public_surplus",
     "state": "MN",
@@ -1410,7 +1455,7 @@
       "precision": "county_centroid"
     },
     "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4139912",
-    "date_listed": null,
+    "date_listed": "Dec 7, 2026 09:00 AM MST",
     "date_closes": "Dec 21, 2026 09:00 AM MST",
     "status": "open",
     "price": {
@@ -1613,7 +1658,7 @@
     },
     "raw_source_data": {
       "title": "Renville County Tax Forfeiture Parcel 33-01200-00",
-      "description_text": "Description Parcel Number: 33-01200-00 Condition: UNKNOWN Legal Description: ORIGINAL PLAT LOTS 3 & 6 BLK 16 Property Address: 411 3 rd Street W, 55342 Estimated Market Value (2026): $ 10,000.00 Starting Bid: $ 10,000.00 Buyer Premium A Buyer Premium of 5% will be added to the final sale price, with a $1 minimum charge per auction, to collect payment. The premium will be visible during the bidding process and included in the required payment. The County collects the Buyer Premium with the winning bidder's payment and pays it to PublicSurplus.com. The Buyer Premium is not part of the sale price used to calculate the State Assurance Fee or the deed tax. Payment Payment Process The auction closes, and PublicSurplus.com emails the winning bidder a winning notification. The Renville County Auditor-Treasurer's office emails the winning bidder a Notice of Award that includes the final amount due. Only this Notice of Award starts the payment period. Please respond promptly so the transaction can be completed in a timely manner. The winning bidder submits payment in full to the Renville County Auditor-Treasurer within ten (10) business days of the date of the Notice of Award. If payment is not received within ten (10) business days, the County may cancel the award, sell to the next highest bidder, or repost the auction. Do not pay from the PublicSurplus.com winning notification. Amounts Due The final amount due is the winning bid plus the Buyer Premium and the fees listed below. The Auditor-Treasurer's office calculates the total and includes it in the Notice of Award. Fees are collected with the winning bidder's payment. Additional fees may include: State Assurance Fee: 3% of total sale price of land, timber, and structures. Assessments: Check with the city/town clerk for any additional assessments the Auditor-Treasurer's office is not aware of. If listed in the sale listing as certified, assessments must be paid in full at the time of sale. Recording Fee: $46.00 or as set "
+      "description_text": "Description Parcel Number: 33-01200-00 Condition: UNKNOWN Legal Description: ORIGINAL PLAT LOTS 3 & 6 BLK 16 *Lot is empty. House has been removed since map photo was taken. Property Address: 411 3 rd Street W, 55342 Estimated Market Value (2026): $ 10,000.00 Starting Bid: $ 10,000.00 Buyer Premium A Buyer Premium of 5% will be added to the final sale price, with a $1 minimum charge per auction, to collect payment. The premium will be visible during the bidding process and included in the required payment. The County collects the Buyer Premium with the winning bidder's payment and pays it to PublicSurplus.com. The Buyer Premium is not part of the sale price used to calculate the State Assurance Fee or the deed tax. Payment Payment Process The auction closes, and PublicSurplus.com emails the winning bidder a winning notification. The Renville County Auditor-Treasurer's office emails the winning bidder a Notice of Award that includes the final amount due. Only this Notice of Award starts the payment period. Please respond promptly so the transaction can be completed in a timely manner. The winning bidder submits payment in full to the Renville County Auditor-Treasurer within ten (10) business days of the date of the Notice of Award. If payment is not received within ten (10) business days, the County may cancel the award, sell to the next highest bidder, or repost the auction. Do not pay from the PublicSurplus.com winning notification. Amounts Due The final amount due is the winning bid plus the Buyer Premium and the fees listed below. The Auditor-Treasurer's office calculates the total and includes it in the Notice of Award. Fees are collected with the winning bidder's payment. Additional fees may include: State Assurance Fee: 3% of total sale price of land, timber, and structures. Assessments: Check with the city/town clerk for any additional assessments the Auditor-Treasurer's office is not aware of. If listed in the sale listing as certified, assessments must be p"
     }
   },
   {
