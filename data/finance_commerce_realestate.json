@@ -1,5 +1,21 @@
 [
   {
+    "mortgagor_name": "Caroline Malone, an unmarried woman",
+    "mortgage_amount": 414000.0,
+    "property_address_raw": "5204 102nd Trl N Brooklyn Park",
+    "house_number": "5204",
+    "street_name": "102nd",
+    "street_suffix": "Trl",
+    "street_direction": "N",
+    "city": "Brooklyn Park",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": "02/12/2027",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4238368",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Steven B. Law and Patricia Law, husband and wife",
     "mortgage_amount": 190000.0,
     "property_address_raw": "20155 County Road 117 Rogers",
@@ -224,6 +240,22 @@
     "matched_executed_by_format": false
   },
   {
+    "mortgagor_name": "David J. Koffa, Jr., a single person",
+    "mortgage_amount": 180500.0,
+    "property_address_raw": "2936 Drew Ave S Minneapolis",
+    "house_number": "2936",
+    "street_name": "Drew",
+    "street_suffix": "Ave",
+    "street_direction": "S",
+    "city": "Minneapolis",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": "12/18/2026",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4228559",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Deanne M Hild; Unmarried",
     "mortgage_amount": 112000.0,
     "property_address_raw": "4034 40th Ave S Minneapolis",
@@ -368,22 +400,6 @@
     "matched_executed_by_format": false
   },
   {
-    "mortgagor_name": "Korto Varnie, unmarried woman",
-    "mortgage_amount": 186558.0,
-    "property_address_raw": "7200 Perry Ct E Brooklyn Center",
-    "house_number": "7200",
-    "street_name": "Perry",
-    "street_suffix": "Ct",
-    "street_direction": "E",
-    "city": "Brooklyn Center",
-    "zip": null,
-    "county": "Hennepin",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4236738",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "Hotel Bloomington 3200 E 81ST, LLC\r\n3. Original",
     "mortgage_amount": 22113000.0,
     "property_address_raw": "3200 E 81st St Bloomington",
@@ -396,6 +412,22 @@
     "county": "the",
     "auction_date": null,
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4237553",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Korto Varnie, unmarried woman",
+    "mortgage_amount": 186558.0,
+    "property_address_raw": "7200 Perry Ct E Brooklyn Center",
+    "house_number": "7200",
+    "street_name": "Perry",
+    "street_suffix": "Ct",
+    "street_direction": "E",
+    "city": "Brooklyn Center",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4236738",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
   },
@@ -558,6 +590,38 @@
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4231038",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Piper Real Estate Company LLC",
+    "mortgage_amount": 354500.0,
+    "property_address_raw": "1305 7th St W Saint Paul",
+    "house_number": "1305",
+    "street_name": "7th",
+    "street_suffix": "St",
+    "street_direction": "W",
+    "city": "Saint Paul",
+    "zip": null,
+    "county": "Ramsey",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4228669",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
+  },
+  {
+    "mortgagor_name": "Piper Real Estate Company LLC",
+    "mortgage_amount": 250000.0,
+    "property_address_raw": "1305 7th St W Saint Paul",
+    "house_number": "1305",
+    "street_name": "7th",
+    "street_suffix": "St",
+    "street_direction": "W",
+    "city": "Saint Paul",
+    "zip": null,
+    "county": "Ramsey",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4228673",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
   },
   {
     "mortgagor_name": "Vernell Brazell",
