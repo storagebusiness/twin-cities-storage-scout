@@ -67,7 +67,7 @@
     "date_closes": "Dec 12, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 30200.0,
+      "current_bid": 45100.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -157,7 +157,7 @@
     "date_closes": "Dec 12, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 20100.0,
+      "current_bid": 20200.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1057,7 +1057,7 @@
     "date_closes": "Dec 21, 2026 09:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4226.95,
+      "current_bid": 4276.95,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2137,7 +2137,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 1227.92,
+      "current_bid": 1252.92,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2272,7 +2272,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4173.07,
+      "current_bid": 4223.07,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2317,7 +2317,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 3800.0,
+      "current_bid": 8100.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2382,6 +2382,411 @@
     "raw_source_data": {
       "title": "Tax-Forfeit Land- Kanabec County  Parcel 21.00605.00",
       "description_text": "Description Parcel Number: 21.00605.00 Property Type: Land only Lot Size (Acres): N/A Zoning: City of Grasston Condition: UNKNOWN Legal Description: Lot 16 Block 1 Grasston Acres STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY KANABEC COUNTY Tax-Forfeited New Forfeiture Sale: This sale is governed by Minnesota Statute 282.005. All sales must be paid in full. Minnesota statute requires that all new forfeitures be offered at public auction unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the initial price, which is the estimated market value (EMV). At this auction, we cannot accept less than the initial price - bidding will start at the initial price. If no buyer is willing to pay the initial price, the price for the property will be reduced to the minimum bid and reoffered at auction. Remember: Your bid is the same as a contract - Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Kanabec County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION: This property is\u00a0being sold \u201c AS IS \u201d.\u00a0It is the bidder's responsibility to research the site, documents, and permitted uses and zoning regulations prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. ***If you are interested in purchasing tax-forfeited property on public auction, you must pay any/all of your delinquent taxes prior to purchasing or bidding. At the time of this auction's closing, each bidder will be presumed to have inspected the site and to have read and to be thoroughly familiar with any and all plans and documents (including any addenda) attached to this auction listing. PAYMENT: Costs Subject to Bid Up - The following fees are based on your final bid and will be added to the total "
+    }
+  },
+  {
+    "id": "publicsurplus-4141468",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141468",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 94800.0,
+      "minimum_bid": 8095.79,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 8095.79,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R15.24.04.377.003 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R15.24.04.377.003 Property Type: LOT & IMPROVEMENTS Lot Size (Acres): 0.197 Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R15.24.04.377.003 Property Type:\u00a0Lot & Improvements Lot Size (Acres): 0.197 Building Size (Sq Feet): Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $94,800.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and close February 18th"
+    }
+  },
+  {
+    "id": "publicsurplus-4141482",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141482",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 32000.0,
+      "minimum_bid": 2884.37,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 2884.37,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R01.09.15.151.004 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R01.09.15.151.004 Property Type: VACANT LOT Lot Size (Acres): 3.20 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R01.09.15.151.004 Property Type:\u00a0Miscellaneous Lot Size (Acres): 3.20 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $32,000.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and c"
+    }
+  },
+  {
+    "id": "publicsurplus-4141495",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141495",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 800.0,
+      "minimum_bid": 1420.54,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 1420.54,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R41.11.26.100.004 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R41.11.26.100.004 Property Type: VACANT LOT Lot Size (Acres): 0.375 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R41.11.26.100.004 Property Type:\u00a0Vacant Lot Lot Size (Acres): 0.375 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $800.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and close"
+    }
+  },
+  {
+    "id": "publicsurplus-4141549",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141549",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 100.0,
+      "minimum_bid": 195.04,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 195.04,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R43.09.16.400.012 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R43.09.16.400.012 Property Type: VACANT LOT Lot Size (Acres): 0.02 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: FAIR Description: Parcel Number:\u00a0R43.09.16.400.012 Property Type:\u00a0Miscellaneous Lot Size (Acres): 0.02 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $100.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and close February "
+    }
+  },
+  {
+    "id": "publicsurplus-4141685",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141685",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 700.0,
+      "minimum_bid": 264.87,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 264.87,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R15.24.04.251.001 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R15.24.04.251.001 Property Type: VACANT LOT Lot Size (Acres): 0.07 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R15.24.04.251.001 Property Type:\u00a0Miscellaneous Lot Size (Acres): 0.07 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $700.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and clos"
+    }
+  },
+  {
+    "id": "publicsurplus-4141712",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141712",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 300.0,
+      "minimum_bid": 219.16,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 219.16,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R09.07.32.402.012 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R09.07.32.402.012 Property Type: VACANT LOT Lot Size (Acres): 0.11 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R09.07.32.402.012 Property Type:\u00a0Vacant Lot Lot Size (Acres): 0.11 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $300.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and close F"
+    }
+  },
+  {
+    "id": "publicsurplus-4141906",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141906",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 4000.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R01.09.06.459.001 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R01.09.06.459.001 Property Type: VACANT LOT Lot Size (Acres): 0.24 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R01.09.06.459.001 Property Type:\u00a0Vacant Lot Lot Size (Acres): 0.24 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. GENERAL DESCRIPTION: Location: City of Mankato Parcel:\u00a0R01.09.06.459.001 Abbreviated Legal Description: MANKATO CITY 006 031 00 Complete Legal Description:\u00a0LOT 6, BLOCK 31, MANKATO CITY Address: N/A PAYMENT TERMS \u2013 AMOUNT(S) DUE UPON SALE Full Payment: Full Payment of the total sale value. 5% buyer premium. State Assurance Fee:\u00a03% of total sale price of land and structures. This percentage is state mandated and goes into the State\u2019s General Fund to cover losses in the event that the state has to defend its right to forfeit land. Recording Fee:\u00a0$46.00 State Deed Fee:\u00a0$25.00 Deed Tax:\u00a00.0033 times the purchase price or $1.65 minimum, whichever "
+    }
+  },
+  {
+    "id": "publicsurplus-4141918",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4141918",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 4014.03,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R01.09.08.128.011 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R01.09.08.128.011 Property Type: VACANT LOT Lot Size (Acres): 0.137 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R01.09.08.128.011 Property Type:\u00a0Vacant Lot Lot Size (Acres): 0.137 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. GENERAL DESCRIPTION: Location: City of Mankato Parcel:\u00a0R01.09.08.128.011 Abbreviated Legal Description: DUKES ADD LOT 7 EX NWLY 155.74' & LOT 8 EX NWLY 100' ALL IN BLOCK 15 Complete Legal Description: LOT 8 EXCEPT THE NORTHWESTERLY 100.00 FEET OF SAID LOT 8 AND LOT 7 EXCEPT THE NORTHWESTERLY 155.74 FEET OF SAID LOT 7 ALL IN BLOCK 15 DUKE'S ADDITION TO MANKATO. Address: 1432 N 6th Street, Mankato, MN 56001 PAYMENT TERMS \u2013 AMOUNT(S) DUE UPON SALE Full Payment: Full Payment of the total sale value. 5% buyer premium. State Assurance Fee:\u00a03% of total sale price of land and structures. This percentage is state mandated and goes into the State\u2019s G"
+    }
+  },
+  {
+    "id": "publicsurplus-4145495",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Blue Earth",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 44.03371,
+      "lng": -94.064012,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4145495",
+    "date_listed": null,
+    "date_closes": "Jan 19, 2027 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 2600.0,
+      "minimum_bid": 256.26,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 256.26,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "R01.09.21.128.006 - Blue Earth County Forfeiture Auction",
+      "description_text": "Description Parcel Number: R01.09.21.128.006 Property Type: VACANT LOT Lot Size (Acres): 1.02 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R01.09.21.128.006 Property Type:\u00a0Miscellaneous Lot Size (Acres): 1.02 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $2,600.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and cl"
     }
   }
 ]
