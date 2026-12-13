@@ -1,185 +1,5 @@
 [
   {
-    "id": "publicsurplus-4138942",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Fillmore",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": null,
-    "coordinates": {
-      "lat": 43.679187,
-      "lng": -92.093937,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138942",
-    "date_listed": "Dec 2, 2026 07:02 AM MST",
-    "date_closes": "Dec 12, 2026 02:00 PM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 7153.08,
-      "minimum_bid": null,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": null,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "not_yet_attempted"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Fillmore County (MN) Minimum Bid Tax Forfeiture Sale 02.0251.000",
-      "description_text": "Description Condition: POOR STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY FILLMORE COUNTY General Description JOHNSONS ADDITION LOT-006 BLOCK-001 LOT 6 BLK 1 JOHNSON ADD ADDRESS: 317 Locust St N, Mabel, MN 55954 Land: 6000 SQ FT\u00a0 \u00a0 \u00a0Building: 2 Story w/Attic This is a residential lot in the City of Mabel. Parcel Number: 02.0251.000 Starting Bid Price: $7,153.08 *Breakdown of Price: $6,304.63 - Taxes; $848.45 - Misc. Costs *Price is subject to additional state, county and other costs as required and described in the Terms of Sale* Pictures Computer Translation: [\n\t\t\t\tHide | Show ] Loading..."
-    }
-  },
-  {
-    "id": "publicsurplus-4138944",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Fillmore",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": null,
-    "coordinates": {
-      "lat": 43.679187,
-      "lng": -92.093937,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138944",
-    "date_listed": "Dec 2, 2026 07:02 AM MST",
-    "date_closes": "Dec 12, 2026 02:00 PM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 45100.0,
-      "minimum_bid": null,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": null,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "not_yet_attempted"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Fillmore County (MN) Tax Forfeiture Sale 05.0095.030 - Prev. Forfeiture",
-      "description_text": "Description Condition: FAIR STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY FILLMORE COUNTY General Description SECT-13 TWP-104 RANGE-008 UNPLATTED LOT 7 NW1/4 NE1/4 EX 2261 SQ FT ADDRESS: 45694 Money Creek Rd, Rushford, MN 55971 Land: 19,443 SQ FT\u00a0 \u00a0 \u00a0Building: Split Story This is a residential lot in the City of Rushford Village. Starting Bid Price: $6,546.28 *Breakdown of Price: $5,423.10 - Taxes; $1,123.18 - Misc. Costs *Price is subject to additional state, county and other costs as required and described in the Terms of Sale* Pictures Computer Translation: [\n\t\t\t\tHide | Show ] Loading..."
-    }
-  },
-  {
-    "id": "publicsurplus-4138957",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Fillmore",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": null,
-    "coordinates": {
-      "lat": 43.679187,
-      "lng": -92.093937,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138957",
-    "date_listed": "Dec 2, 2026 07:02 AM MST",
-    "date_closes": "Dec 12, 2026 02:00 PM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 9547.09,
-      "minimum_bid": null,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": null,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "not_yet_attempted"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Fillmore County (MN) Tax Forfeiture Sale 09.0065.000",
-      "description_text": "Description Condition: POOR STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY FILLMORE COUNTY General Description CANTON ORIGINAL PLAT LOT-108 LOTS 108 & 109 ADDRESS: 306 Main St N, Canton, MN 55923 Land: 6000 SQ FT\u00a0 \u00a0 \u00a0Building: 1.5 Story This is a residential lot in the City of Canton. Starting Bid Price: $9,547.09 *Breakdown of Price: $9,000.53 - Taxes; $546.56- Misc. Costs *Price is subject to additional state, county and other costs as required and described in the Terms of Sale* Pictures Computer Translation: [\n\t\t\t\tHide | Show ] Loading..."
-    }
-  },
-  {
-    "id": "publicsurplus-4138958",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Fillmore",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": null,
-    "coordinates": {
-      "lat": 43.679187,
-      "lng": -92.093937,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138958",
-    "date_listed": "Dec 2, 2026 07:02 AM MST",
-    "date_closes": "Dec 12, 2026 02:00 PM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 20200.0,
-      "minimum_bid": null,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": null,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "not_yet_attempted"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Fillmore County (MN) Tax Forfeiture Sale 36.0420.000",
-      "description_text": "Description Condition: FAIR STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY FILLMORE COUNTY General Description ALLENS ADDITION LOT-011 BLOCK-008 OLS ADDED TO BLK 8 LOT 11 & S27' LOT 12 ALLENS ADD ADDRESS: 410 Division Ave, Spring Valley, MN 55975 Land: 10,977 SQ FT\u00a0 \u00a0 \u00a0Building: 1.5 Story This is a residential lot in the City of Spring Valley. Starting Bid Price: $10,465.90 *Breakdown of Price: $9,232.20 - Taxes; $1,233.70- Misc. Costs *Price is subject to additional state, county and other costs as required and described in the Terms of Sale* Pictures Computer Translation: [\n\t\t\t\tHide | Show ] Loading..."
-    }
-  },
-  {
     "id": "publicsurplus-4120529",
     "source": "public_surplus",
     "state": "MN",
@@ -1057,7 +877,7 @@
     "date_closes": "Dec 21, 2026 09:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4276.95,
+      "current_bid": 4326.95,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2317,7 +2137,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 8100.0,
+      "current_bid": 9100.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
