@@ -877,7 +877,7 @@
     "date_closes": "Dec 21, 2026 09:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4326.95,
+      "current_bid": 4376.95,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1912,7 +1912,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4213.67,
+      "current_bid": 4263.67,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2137,7 +2137,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 9100.0,
+      "current_bid": 9900.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
