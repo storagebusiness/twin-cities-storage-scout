@@ -1,5 +1,21 @@
 [
   {
+    "mortgagor_name": "Troy E Hudson (Unmarried)",
+    "mortgage_amount": 876000.0,
+    "property_address_raw": "5595 Bristol Ln Minnetonka",
+    "house_number": "5595",
+    "street_name": "Bristol",
+    "street_suffix": "Ln",
+    "street_direction": "",
+    "city": "Minnetonka",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": "03/05/2027",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4240145",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Kara Keogh, A Single Woman",
     "mortgage_amount": 310400.0,
     "property_address_raw": "5446 Pleasant Ave Minneapolis",

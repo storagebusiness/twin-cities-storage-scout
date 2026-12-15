@@ -1912,7 +1912,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4263.67,
+      "current_bid": 4313.67,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1957,7 +1957,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 1252.92,
+      "current_bid": 5500.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2047,7 +2047,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 3069.07,
+      "current_bid": 8600.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -2202,6 +2202,539 @@
     "raw_source_data": {
       "title": "Tax-Forfeit Land- Kanabec County  Parcel 21.00605.00",
       "description_text": "Description Parcel Number: 21.00605.00 Property Type: Land only Lot Size (Acres): N/A Zoning: City of Grasston Condition: UNKNOWN Legal Description: Lot 16 Block 1 Grasston Acres STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY KANABEC COUNTY Tax-Forfeited New Forfeiture Sale: This sale is governed by Minnesota Statute 282.005. All sales must be paid in full. Minnesota statute requires that all new forfeitures be offered at public auction unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the initial price, which is the estimated market value (EMV). At this auction, we cannot accept less than the initial price - bidding will start at the initial price. If no buyer is willing to pay the initial price, the price for the property will be reduced to the minimum bid and reoffered at auction. Remember: Your bid is the same as a contract - Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Kanabec County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION: This property is\u00a0being sold \u201c AS IS \u201d.\u00a0It is the bidder's responsibility to research the site, documents, and permitted uses and zoning regulations prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. ***If you are interested in purchasing tax-forfeited property on public auction, you must pay any/all of your delinquent taxes prior to purchasing or bidding. At the time of this auction's closing, each bidder will be presumed to have inspected the site and to have read and to be thoroughly familiar with any and all plans and documents (including any addenda) attached to this auction listing. PAYMENT: Costs Subject to Bid Up - The following fees are based on your final bid and will be added to the total "
+    }
+  },
+  {
+    "id": "publicsurplus-4138243",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138243",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 76800.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#2-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 20762 ATLANTIC PUFFIN DR Tract #:\u00a0 2 Parcel:\u00a0 08-007-1201 Acreage: 29.60 Sec: 7-54-24 City/Township: Blackberry Township Legal: NW NE LESS S 800FT OF W 270FT & LESS N CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 29.60 acres located in Blackberry Township. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the Township of Blackberry for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO TAX FO"
+    }
+  },
+  {
+    "id": "publicsurplus-4138244",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138244",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 700.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#3-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY NOTE:\u00a0 Parcel is landlocked without legal access. This parcel is 1/24 interest in surface ownership only, any portion of the mineral estate associated with this parcel is not part of this sale. Purchaser will not own any interest in the stockpiled personal property located on the surface and other undivided interest parcels exist in this surface estate and those interests are not part of this sale. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 NORTH OF MESABI TRAIL \u2013 NO ACCESS \u2013 GREENWAY TWP Tract #:\u00a0 3 Parcel:\u00a0 18-007-4419 Acreage: 10.01 Sec: 7-56-23 City/Tow"
+    }
+  },
+  {
+    "id": "publicsurplus-4138245",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138245",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 4300.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#4-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 OAK RIDGE ESTATES \u2013 W OF HWY 65 \u2013 GREENWAY TWP Tract #:\u00a0 4 Parcel:\u00a0 18-505-0210 Acreage: 0.50 Sec: 36-56-23 City/Township: Greenway Township Legal: LOT 1 BLK 2, OAK RIDGE ESTATES CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 0.50 acres located in Greenway Township. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the Township of Greenway for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO"
+    }
+  },
+  {
+    "id": "publicsurplus-4138246",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138246",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 2500.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#5-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 TRIANGLE PARCEL S OF SUNNY BEACH RD \u2013 HARRIS TWP Tract #:\u00a0 5 Parcel:\u00a0 19-015-3301 Acreage: 0.38 Sec: 15-54-25 City/Township: Harris Township Legal: UNPLATTED PT LOT 1 LYG E OF CREEK & S OF C/L CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 0.38 acres located in Harris Township. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the Township of Harris for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO"
+    }
+  },
+  {
+    "id": "publicsurplus-4138247",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138247",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 310100.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#6-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 14450 N LITTLE SWEDEN RD, NASHWAUK TWP Tract #:\u00a0 6 Parcel:\u00a0 30-017-4301 Acreage: 29.67 Sec: 17-57-22 City/Township: Nashwauk Township Legal: SW-SE LESS E 1/4 CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 29.67 acres located in Nashwauk Township. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the Township of Nashwauk for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO TAX FORFEITED LANDS"
+    }
+  },
+  {
+    "id": "publicsurplus-4138248",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138248",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 43500.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#7-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 N OF HWY 8 \u2013 INTERSEC W/PLEASANT VIEW RD, NASHWAUK TWP Tract #:\u00a0 7 Parcel:\u00a0 30-114-3400 Acreage: 40.28 Sec: 14-57-23 City/Township: Nashwauk Township Legal: SE SW CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 40.28 acres located in Nashwauk Township. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the Township of Nashwauk for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO TAX FORFEITED "
+    }
+  },
+  {
+    "id": "publicsurplus-4138249",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138249",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 61700.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#8-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY NOTE: Minnesota Statute 282.018 requires authority having jurisdiction over the lands impose conditions for protection of watersheds, wildlife habitat, shorelines and scenic features. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 32528 COUNTY ROAD 39, DEER RIVER Tract #:\u00a0 8 Parcel:\u00a0 75-027-2402 Acreage: 5.73 Sec: 27-145-26 City/Township: 145-26 Unorg Township Legal: N \u00bd OF S \u00bd OF LOT 2 LYG E OF CSAH 39 CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 5.73 acres located in 145-26 Unorg Township. Contact Itasca County Environme"
+    }
+  },
+  {
+    "id": "publicsurplus-4138251",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138251",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 21100.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#10-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY NOTE: Minnesota Statute 282.018 requires authority having jurisdiction over the lands impose conditions for protection of watersheds, wildlife habitat, shorelines and scenic features. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 3515 RIVER RD, GRAND RAPIDS Tract #:\u00a0 10 Parcel:\u00a0 91-035-2410 Acreage: 0.86 Sec: 35-55-25 City/Township: Grand Rapids City Legal: S 150FT OF N 450FT LYG E OF RD AS MEAS ALG CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 0.86 acres located in Grand Rapids City. Contact Itasca County Environmental Se"
+    }
+  },
+  {
+    "id": "publicsurplus-4138252",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138252",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 36400.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#12-STATE OF MN TAX FORFEIT PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY NOTE:\u00a0Contact City of Grand Rapids on zoning information for allowed uses of property. Public information sources indicate parcels zoned as Conservancy/Shoreland Public Use for associated uses of city parks and open space.\u00a0\u00a0Minnesota Statute 282.018 requires authority having jurisdiction over the lands impose conditions for protection of watersheds, wildlife habitat, shorelines and scenic features. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 S OF MISSISSIPPI RVR \u2013 N OF SE 4 TH ST OFF RIVER RD Tract #:\u00a0 12 Parcel:\u00a0 91-650-0120/0210/0220/0310/3830 Acreage: 5.9"
+    }
+  },
+  {
+    "id": "publicsurplus-4138254",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138254",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 8800.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#15-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 110 W 3 RD AVE, KEEWATIN Tract #:\u00a0 15 Parcel:\u00a0 92-410-0740 Acreage: 0.10 Sec: 25-57-22 City/Township: Keewatin City Legal: LOT 11 BLK 7, PLAT OF KEEWATIN CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 0.10 acres located in Keewatin City. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the City of Keewatin for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO TAX FORFEITED LANDS SOLD. SUBJEC"
+    }
+  },
+  {
+    "id": "publicsurplus-4138255",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138255",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 32600.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#16-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 218 N 1 ST ST, KEEWATIN Tract #\u00a0 16 Parcel:\u00a0 92-410-0910 Acreage: 0.09 Sec: 25-57-22 City/Township: Keewatin City Legal: LOT 1 BLK 9, PLAT OF KEEWATIN CLICK HERE TO ACCESS INTERACTIVE COUNTY MAP. Comments: This parcel is approximately 0.09 acres located in Keewatin City. Contact Itasca County Environmental Services for permitted uses and zoning questions. Check with the City of Keewatin for more information on certified, pending or future assessments that may be reinstated. NO WELL FEE . ITASCA COUNTY MAKES NO REPRESENTATIONS, WARRANTIES OR GUARANTEES WITH RESPECT TO ACCESS TO TAX FORFEITED LANDS SOLD. SUBJECT T"
+    }
+  },
+  {
+    "id": "publicsurplus-4138257",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138257",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 22100.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#18-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY NOTE:\u00a0 Parcel is landlocked without legal access. These parcels are 1/560 interest and 1/24 interest, respectively, in surface ownership only and any portion of the mineral estate associated with this parcel is not part of this sale. Other undivided interest parcels exist in this surface estate and those interests are not part of this sale. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 UND INTEREST IN NWSE Tract #:\u00a0 18 Parcel:\u00a0 94-018-4225/4226 Acreage: 77.08 Sec: 18-56-23 City/Township: Marble City Legal: UND 1/560 INT IN NW SE; AND UND 1/24 INT IN NW SE CLIC"
+    }
+  },
+  {
+    "id": "publicsurplus-4138258",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": null,
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": null,
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4138258",
+    "date_listed": "Dec 14, 2026 09:00 AM MST",
+    "date_closes": "Jan 13, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 2413800.0,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "#20-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY This parcel is part of a permitted scram mining operation. The facility has been idled, and reclamation obligations remain. Any auxiliary mining features (e.g. roads, pipes, water management structures), need to be reclaimed. Questions regarding former mining features or reclamation status can be addressed to Minnesota DNR Lands and Minerals Division. Contact: Kathryn Larson ( kathryn.larson@state.mn.us ), Minnesota Dept of Natural Resources, Lands and Minerals Division. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 27692 COUNTY ROAD 10, BOVEY Tract #:\u00a0 20 Par"
     }
   },
   {
@@ -2565,7 +3098,7 @@
     }
   },
   {
-    "id": "publicsurplus-4145495",
+    "id": "publicsurplus-4145610",
     "source": "public_surplus",
     "state": "MN",
     "county": "Blue Earth",
@@ -2582,7 +3115,7 @@
       "lng": -94.064012,
       "precision": "county_centroid"
     },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4145495",
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4145610",
     "date_listed": null,
     "date_closes": "Jan 19, 2027 01:00 PM MST",
     "status": "open",
@@ -2605,7 +3138,7 @@
       "census_tract": null
     },
     "raw_source_data": {
-      "title": "R01.09.21.128.006 - Blue Earth County Forfeiture Auction",
+      "title": "R01.09.21.128.006 - Blue Earth County Forfeiture Auction - R01.09.21.128.006",
       "description_text": "Description Parcel Number: R01.09.21.128.006 Property Type: VACANT LOT Lot Size (Acres): 1.02 Building Size (Sq Feet): N/A Zoning: CONTACT JURISDICTION Condition: SEE DESCRIPTION Description: Parcel Number:\u00a0R01.09.21.128.006 Property Type:\u00a0Miscellaneous Lot Size (Acres): 1.02 Building Size (Sq Feet):\u00a0N/A Zoning:\u00a0CONTACT JURISDICTION Condition:\u00a0SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY BLUE EARTH COUNTY ALL LAND SALES ARE SOLD AS IS, WITHOUT WARRANTIES (EXPRESS OR IMPLIED) OR REPRESENTATION OF ANY KIND. BLUE EARTH COUNTY MAKES NO REPRESENTATIONS, WARRANTIES, OR GUARANTEES WITH RESPECT TO ACCESS TO STATE TAX FORFEITED LANDS SOLD. HOWEVER, ALL LAND SALES ARE STILL SUBJECT TO ANY/ALL EXISTING EASEMENT(S) OF RECORD AND RIGHT(S)-OF-WAY. OBLIGATION OF BIDDER At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Blue Earth County Online Land Sales: Standard Disclaimer and Blue Earth County Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which reflects the Estimated Market Value (EMV). The Initial Price auction will open January 12, 2027, and close January 19th, 2027, at 2:00 p.m. CST Initial Price: $2,600.00 If property does not sell at the Initial Price, the price for the property will be adjusted to the Minimum Bid Price (delinquent balance plus forfeiture costs) and offered for auction again. The Minimum Bid auction will open February 11th and cl"
     }
   }
