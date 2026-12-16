@@ -900,6 +900,51 @@
     }
   },
   {
+    "id": "publicsurplus-4147476",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Douglas",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 45.936835,
+      "lng": -95.462155,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4147476",
+    "date_listed": null,
+    "date_closes": "Dec 22, 2026 01:00 PM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 4313.26,
+      "minimum_bid": 4313.26,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": 4313.26,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "Douglas County Tax Forfeiture Sale #72-0205-000",
+      "description_text": "Description Condition: SEE DESCRIPTION Parcel Number: 72-0205-000 3 rd Street N Evansville, MN 56326 City/Twp: Evansville City Legal: Lot 1, Block 12, Townsite of Evansville excepting a piece 40\u2019 in width lying along the side of and parallel to right-of-way of railroad. Assessed value:\u00a0$5,100 Special Assessments due at time of forfeiture:\u00a0$2,588.06 Special Assessments that may be reassessed by taxing entity after sale: $2,209.97 Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which is the current Estimated Market Value (EMV) at the time of forfeiture. This property has satisfied the Initial auction requirements according to MN Statute and is now available until sold. The property will continue to be listed at it's Minimum Price within the Auditor Treasurer's office, on the County website, and periodically on this auction site until sold. The Minimum Bid auction will open December 16th and close December 22nd, 2026, at 2:00 p.m. Minimum Bid Price: $4,313.26 Obligation of Bidder At the time of the auction\u2019s closing, each bidder will be presumed to have read and to be thoroughly familiar with all Douglas County (MN) - Online Land Sales documents, including but not limited to the Standard Disclaimer and Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Payment Requirements PAYMENT IN FULL. At the time of this auction's closing, each bidder will be presumed to have inspected the site and to have read and to be thoroughly familiar with documents attached to this auction listing. Full payment will include the final bidding price plus applicable fees according to the Terms of Sale. Fees: The C"
+    }
+  },
+  {
     "id": "publicsurplus-4126332",
     "source": "public_surplus",
     "state": "MN",
@@ -2137,7 +2182,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 9900.0,
+      "current_bid": 10600.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
