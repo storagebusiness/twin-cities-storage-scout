@@ -1,119 +1,308 @@
 [
   {
-    "renter_name": "Yia Vang",
-    "contents_text": "computer equip. furniture boxes",
+    "renter_name": "Cathy Hansen",
+    "contents_text": "television vacuum cleaner furniture boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Josiah Vang",
-    "contents_text": "computer equip. furniture boxes",
+    "renter_name": "Sarah Johnson",
+    "contents_text": "television tool box vacuum cleaner furniture boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Andrew Wakooli",
+    "renter_name": "Lairy Madison",
+    "contents_text": "television tool box vacuum cleaner furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Mary Servellon Escobar",
+    "contents_text": "boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Alba Escobar",
+    "contents_text": "boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Miriah Carruth",
+    "contents_text": "boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Alicea Deloye-Romo",
+    "contents_text": "boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Lisa Locken",
+    "contents_text": "Boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Carly Locken",
+    "contents_text": "Boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239461",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Ronald Schneider",
+    "contents_text": "bicycle camping equip. tool box luggage",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239463",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Julius Hill",
+    "contents_text": "boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239463",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Jason Reichert",
+    "contents_text": "furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239463",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Brandon Gloe",
+    "contents_text": "tools vacuum cleaner luggage furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4239463",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Malik Owens",
+    "contents_text": "Compressor, bike tires, boxes, miscellaneous household goods",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Edward Lief",
+    "contents_text": "Boxes, bags, newspapers, CRT television, bottles, and miscellaneous household goods",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Alphonso Whitelaw",
+    "contents_text": "Luggage and clothing",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Kirinda Anderson",
+    "contents_text": "Furniture, electronics, boxes, miscellaneous household goods",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Todd Thompson",
+    "contents_text": "Furniture, storage tubs, boxes",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Denise Brown",
+    "contents_text": "Appliances, CRTV, Storage tubs, furniture",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Pa Thao",
+    "contents_text": "Furniture, electronics, boxes, miscellaneous household goods",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Alejandra Thatcher",
+    "contents_text": "Furniture, various household appliances, boxes, artwork, bags",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Troy Smothers",
+    "contents_text": "Furniture, boxes, miscellaneous household goods",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Elton Bell",
+    "contents_text": "Shelving, utility dolly, boxes, storage tubs, tools, miscellaneous household goods",
+    "facility_address_raw": "2060 7th St W, St Paul MN, 55116",
+    "facility_address_normalized": "2060 7th st w st paul mn 55116",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4235311",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Craig Moeller",
+    "contents_text": "snowblower furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Joyce Moeller",
+    "contents_text": "snowblower furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Ernie Saez",
+    "contents_text": "computer equip. microwave exercise equip.",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Jameka Kelly",
+    "contents_text": "bicycle snowblower luggage furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Shirlaun Kelly",
+    "contents_text": "bicycle snowblower luggage furniture boxes",
+    "facility_address_raw": "UNKNOWN (Ramsey County)",
+    "facility_address_normalized": "unknown (ramsey county)",
+    "auction_date": "",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
+    "source": "stpaul_legal_ledger"
+  },
+  {
+    "renter_name": "Lisa Locken",
     "contents_text": "luggage furniture boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Carol Meyer",
-    "contents_text": "television stereo equip. furniture boxes",
-    "facility_address_raw": "UNKNOWN (Ramsey County)",
-    "facility_address_normalized": "unknown (ramsey county)",
-    "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
-    "source": "stpaul_legal_ledger"
-  },
-  {
-    "renter_name": "Kane Aljets",
-    "contents_text": "television stereo equip. furniture boxes",
-    "facility_address_raw": "UNKNOWN (Ramsey County)",
-    "facility_address_normalized": "unknown (ramsey county)",
-    "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
-    "source": "stpaul_legal_ledger"
-  },
-  {
-    "renter_name": "Danoald Tobritzhofer",
-    "contents_text": "vacuum cleaner luggage boxes",
-    "facility_address_raw": "UNKNOWN (Ramsey County)",
-    "facility_address_normalized": "unknown (ramsey county)",
-    "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
-    "source": "stpaul_legal_ledger"
-  },
-  {
-    "renter_name": "Cortny Rousseau",
-    "contents_text": "vacuum cleaner luggage boxes",
-    "facility_address_raw": "UNKNOWN (Ramsey County)",
-    "facility_address_normalized": "unknown (ramsey county)",
-    "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
-    "source": "stpaul_legal_ledger"
-  },
-  {
-    "renter_name": "Jean Foster",
-    "contents_text": "space heater luggage boxes",
-    "facility_address_raw": "UNKNOWN (Ramsey County)",
-    "facility_address_normalized": "unknown (ramsey county)",
-    "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223294",
-    "source": "stpaul_legal_ledger"
-  },
-  {
-    "renter_name": "Malissa Trent",
+    "renter_name": "Carly Locken",
     "contents_text": "luggage furniture boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223299",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231693",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Lendell Williams",
-    "contents_text": "luggage boxes",
+    "renter_name": "Maritza Mejia",
+    "contents_text": "television luggage boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223299",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231696",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Mary Acon",
-    "contents_text": "luggage boxes",
+    "renter_name": "Stephanie Mejia",
+    "contents_text": "television luggage boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223299",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231696",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Ezrah Iverson",
-    "contents_text": "bicycle camping equip. golf clubs luggage",
+    "renter_name": "Antonio Morales",
+    "contents_text": "tool box boxes",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223299",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231696",
     "source": "stpaul_legal_ledger"
   },
   {
-    "renter_name": "Jennifer Iverson",
-    "contents_text": "bicycle camping equip. golf clubs luggage",
+    "renter_name": "Birdie Gill",
+    "contents_text": "Bicycle",
     "facility_address_raw": "UNKNOWN (Ramsey County)",
     "facility_address_normalized": "unknown (ramsey county)",
     "auction_date": "",
-    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4223299",
+    "source_url": "https://minnlawyer.com/public-notice/search-detail?indexgroup=personal_property&detail=4231696",
     "source": "stpaul_legal_ledger"
   }
 ]
