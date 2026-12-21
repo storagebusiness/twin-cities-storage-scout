@@ -686,21 +686,5 @@
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4224271",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
-  },
-  {
-    "mortgagor_name": "Peters Properties III LLC",
-    "mortgage_amount": 1310000.0,
-    "property_address_raw": "9100 Grand Ave S Bloomington",
-    "house_number": "9100",
-    "street_name": "Grand",
-    "street_suffix": "Ave",
-    "street_direction": "S",
-    "city": "Bloomington",
-    "zip": null,
-    "county": "the",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4223115",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": true
   }
 ]

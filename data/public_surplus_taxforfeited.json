@@ -1,50 +1,5 @@
 [
   {
-    "id": "publicsurplus-4139912",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Mahnomen",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": "19-024-0620",
-    "coordinates": {
-      "lat": 47.328387,
-      "lng": -95.811089,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4139912",
-    "date_listed": "Dec 7, 2026 09:00 AM MST",
-    "date_closes": "Dec 21, 2026 09:00 AM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 7100.0,
-      "minimum_bid": null,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": null,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "not_yet_attempted"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Mahnomen County Tax-Forfeiture (PID 19-024-0620)",
-      "description_text": "Description Parcel Number: 19-024-0620 Property Type: Residential Lot Size (Acres): .38 Building Size (Sq Feet): N/A Zoning: Contact Jurisdiction Condition: SEE DESCRIPTION Description STATE OF MINNESOTA TAX-FORFEITED PROPERTY, MANAGED BY MAHNOMEN COUNTY General Description Beginning at a point 433 feet East and 33 feet South of the Center of Section 24, Township 143 North, Range 42 West of the Fifth Principal Meridian; thence due South 145 feet, more or less, thence due East 140 feet, more or less, thence due South 118 feet, more or less, thence due West 140 feet, more or less, thence due North 118 feet to the point of beginning; being part of the NW1/4 SE1/4. Parcel Number: 19-024-0620 Starting Bid Price:\u00a0$4,226.95 The parcel of land that is contained herein shall be sold to the highest bidder at public sale.\u00a0\u00a0The sale will be governed by the provisions of Minnesota Statute 282.005.\u00a0 The starting bid price listed above is equal to the minimum bid price.\u00a0 The initial public auction sale commenced at 10:00 a.m. Tuesday, November 3, 2026, and ended at 10:00 a.m. Thursday, December 3, 2026, on the www.publicsurplus.com website.\u00a0 Since this parcel did not sell at the initial public auction sale, it is now being offered at a minimum bid auction.\u00a0 The minimum bid auction price is the sum of delinquent taxes, special assessments, penalties, interest and costs assigned to the parcel.\u00a0 This may be more than or less than, the initial sale price.\u00a0 The minimum bid auction will commence at 10:00 a.m. Monday, December 7, 2026, and end at 10:00 a.m. Monday, December 21, 2026.\u00a0 The minimum bid for this parcel has been calculated as $4,226.95 per Minnesota Statute \u00a7282.005 Subd.4.(b). Obligation of Bidder At the time of auction's closing, each bidder will be presumed to have read and to be thoroughly familiar with any and all plans, contract documents and documents attached to the auction listing, including but not limited to Mahnomen County Online Land Sales: Standard Disclaimer a"
-    }
-  },
-  {
     "id": "publicsurplus-4147476",
     "source": "public_surplus",
     "state": "MN",
@@ -371,7 +326,7 @@
       "notes": "Phase not extractable from category listing page."
     },
     "address": null,
-    "parcel_id": "31-004200-00",
+    "parcel_id": "31-04200-00",
     "coordinates": {
       "lat": 44.723697,
       "lng": -94.955616,
@@ -400,8 +355,8 @@
       "census_tract": null
     },
     "raw_source_data": {
-      "title": "Renville County Tax Forfeiture Parcel 31-004200-00",
-      "description_text": "Description Parcel Number: 31-004200-00 Condition: UNKNOWN Legal Description: FAIRFAX RAILROAD LOTS ALL OF LOTS 20, 21 & 22 & E 73.15\u2019 OF LOT 19 (1.70 AC) Property Address: 55332 Estimated Market Value (2026): $ 31,800.00 Starting Bid: $ 31,800.00 Buyer Premium A Buyer Premium of 5% will be added to the final sale price, with a $1 minimum charge per auction, to collect payment. The premium will be visible during the bidding process and included in the required payment. The County collects the Buyer Premium with the winning bidder's payment and pays it to PublicSurplus.com. The Buyer Premium is not part of the sale price used to calculate the State Assurance Fee or the deed tax. Payment Payment Process The auction closes, and PublicSurplus.com emails the winning bidder a winning notification. The Renville County Auditor-Treasurer's office emails the winning bidder a Notice of Award that includes the final amount due. Only this Notice of Award starts the payment period. Please respond promptly so the transaction can be completed in a timely manner. The winning bidder submits payment in full to the Renville County Auditor-Treasurer within ten (10) business days of the date of the Notice of Award. If payment is not received within ten (10) business days, the County may cancel the award, sell to the next highest bidder, or repost the auction. Do not pay from the PublicSurplus.com winning notification. Amounts Due The final amount due is the winning bid plus the Buyer Premium and the fees listed below. The Auditor-Treasurer's office calculates the total and includes it in the Notice of Award. Fees are collected with the winning bidder's payment. Additional fees may include: State Assurance Fee: 3% of total sale price of land, timber, and structures. Assessments: Check with the city/town clerk for any additional assessments the Auditor-Treasurer's office is not aware of. If listed in the sale listing as certified, assessments must be paid in full at the time of sale. Recor"
+      "title": "Renville County Tax Forfeiture Parcel 31-04200-00",
+      "description_text": "Description Parcel Number: 31-04200-00 Condition: UNKNOWN Legal Description: FAIRFAX RAILROAD LOTS ALL OF LOTS 20, 21 & 22 & E 73.15\u2019 OF LOT 19 (1.70 AC) Property Address: 55332 Estimated Market Value (2026): $ 31,800.00 Starting Bid: $ 31,800.00 Buyer Premium A Buyer Premium of 5% will be added to the final sale price, with a $1 minimum charge per auction, to collect payment. The premium will be visible during the bidding process and included in the required payment. The County collects the Buyer Premium with the winning bidder's payment and pays it to PublicSurplus.com. The Buyer Premium is not part of the sale price used to calculate the State Assurance Fee or the deed tax. Payment Payment Process The auction closes, and PublicSurplus.com emails the winning bidder a winning notification. The Renville County Auditor-Treasurer's office emails the winning bidder a Notice of Award that includes the final amount due. Only this Notice of Award starts the payment period. Please respond promptly so the transaction can be completed in a timely manner. The winning bidder submits payment in full to the Renville County Auditor-Treasurer within ten (10) business days of the date of the Notice of Award. If payment is not received within ten (10) business days, the County may cancel the award, sell to the next highest bidder, or repost the auction. Do not pay from the PublicSurplus.com winning notification. Amounts Due The final amount due is the winning bid plus the Buyer Premium and the fees listed below. The Auditor-Treasurer's office calculates the total and includes it in the Notice of Award. Fees are collected with the winning bidder's payment. Additional fees may include: State Assurance Fee: 3% of total sale price of land, timber, and structures. Assessments: Check with the city/town clerk for any additional assessments the Auditor-Treasurer's office is not aware of. If listed in the sale listing as certified, assessments must be paid in full at the time of sale. Record"
     }
   },
   {
@@ -1102,7 +1057,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 18100.0,
+      "current_bid": 18300.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1147,7 +1102,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 6001.0,
+      "current_bid": 6301.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1192,7 +1147,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 3069.07,
+      "current_bid": 3170.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1237,7 +1192,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 4223.07,
+      "current_bid": 4273.7,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1372,7 +1327,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 13653.07,
+      "current_bid": 18100.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
