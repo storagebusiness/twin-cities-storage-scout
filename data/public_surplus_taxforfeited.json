@@ -1,50 +1,5 @@
 [
   {
-    "id": "publicsurplus-4147476",
-    "source": "public_surplus",
-    "state": "MN",
-    "county": "Douglas",
-    "listing_category": "tax_forfeited_land",
-    "listing_type": {
-      "owner": "state",
-      "phase": "unknown",
-      "notes": "Phase not extractable from category listing page."
-    },
-    "address": null,
-    "parcel_id": null,
-    "coordinates": {
-      "lat": 45.936835,
-      "lng": -95.462155,
-      "precision": "county_centroid"
-    },
-    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4147476",
-    "date_listed": "Dec 16, 2026 01:00 PM MST",
-    "date_closes": "Dec 22, 2026 01:00 PM MST",
-    "status": "open",
-    "price": {
-      "current_bid": 4313.26,
-      "minimum_bid": 4313.26,
-      "tier1_emv_price": null,
-      "tier2_minimum_price": 4313.26,
-      "price_basis": "minimum_bid_only"
-    },
-    "assessed_value": {
-      "emv_total": null,
-      "source": "mn_pending",
-      "lookup_status": "not_yet_attempted"
-    },
-    "buildable": true,
-    "buildability_notes": [],
-    "area_wealth": {
-      "census_acs_median_income": null,
-      "census_tract": null
-    },
-    "raw_source_data": {
-      "title": "Douglas County Tax Forfeiture Sale #72-0205-000",
-      "description_text": "Description Condition: SEE DESCRIPTION Parcel Number: 72-0205-000 3 rd Street N Evansville, MN 56326 City/Twp: Evansville City Legal: Lot 1, Block 12, Townsite of Evansville excepting a piece 40\u2019 in width lying along the side of and parallel to right-of-way of railroad. Assessed value:\u00a0$5,100 Special Assessments due at time of forfeiture:\u00a0$2,588.06 Special Assessments that may be reassessed by taxing entity after sale: $2,209.97 Minnesota Statute 282.005 requires that all new forfeitures be offered at public auctions unless they are repurchased or withheld by the Department of Natural Resources (DNR). Properties are first offered at the Initial Price, which is the current Estimated Market Value (EMV) at the time of forfeiture. This property has satisfied the Initial auction requirements according to MN Statute and is now available until sold. The property will continue to be listed at it's Minimum Price within the Auditor Treasurer's office, on the County website, and periodically on this auction site until sold. The Minimum Bid auction will open December 16th and close December 22nd, 2026, at 2:00 p.m. Minimum Bid Price: $4,313.26 Obligation of Bidder At the time of the auction\u2019s closing, each bidder will be presumed to have read and to be thoroughly familiar with all Douglas County (MN) - Online Land Sales documents, including but not limited to the Standard Disclaimer and Terms and Conditions. The failure or omission of any bidder to examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. A winning bid by a qualified buyer constitutes a legally binding contract. Payment Requirements PAYMENT IN FULL. At the time of this auction's closing, each bidder will be presumed to have inspected the site and to have read and to be thoroughly familiar with documents attached to this auction listing. Full payment will include the final bidding price plus applicable fees according to the Terms of Sale. Fees: The C"
-    }
-  },
-  {
     "id": "publicsurplus-4126332",
     "source": "public_surplus",
     "state": "MN",
@@ -112,7 +67,7 @@
     "date_closes": "Dec 23, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 1700.0,
+      "current_bid": 1725.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -292,7 +247,7 @@
     "date_closes": "Dec 23, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 5400.0,
+      "current_bid": 6000.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -697,7 +652,7 @@
     "date_closes": "Dec 23, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 2000.0,
+      "current_bid": 2050.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1012,7 +967,7 @@
     "date_closes": "Dec 23, 2026 02:00 PM MST",
     "status": "open",
     "price": {
-      "current_bid": 500.0,
+      "current_bid": 530.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1237,7 +1192,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 10600.0,
+      "current_bid": 10800.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -1880,6 +1835,141 @@
     "raw_source_data": {
       "title": "#20-STATE OF MN TAX FORFEITED PROP MNGD BY ITASCA CTY",
       "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX FORFEITED PROPERTY, MANANGED BY ITASCA COUNTY This parcel is part of a permitted scram mining operation. The facility has been idled, and reclamation obligations remain. Any auxiliary mining features (e.g. roads, pipes, water management structures), need to be reclaimed. Questions regarding former mining features or reclamation status can be addressed to Minnesota DNR Lands and Minerals Division. Contact: Kathryn Larson ( kathryn.larson@state.mn.us ), Minnesota Dept of Natural Resources, Lands and Minerals Division. Interested parties are encouraged to contact a real estate attorney regarding legal questions. *** PLEASE BE ADVISED, A REFUNDABLE $500 BID DEPOSIT, VIA A WIRE TRANSFER, IS REQUIRED IN ORDER TO BID ON THIS AUCTION. IT IS RECOMMENDED REGISTERED BIDDERS SEND THEIR DEPOSIT TO PUBLIC SURPLUS AT LEAST 72 HOURS PRIOR TO THE LAST DAY OF THE AUCTION TO ASSURE PROCESSING TIME. PLEASE SEE THE SALE BROCHURE\u2019S TERMS AND CONDITIONS FOR INFORMATION ON HOW TO PROCESS THIS WIRE. DISCLAIMER: PAYMAC/PUBLIC SURPLUS WILL COLLECT THE BID DEPOSIT FOR ITASCA COUNTY; HOWEVER, ITASCA COUNTY WILL COLLECT THE FINAL PAYMENT OF YOUR AWARDED AUCTION(S). THE INSTRUCTIONS ON HOW TO PAY FOR YOUR AWARDED AUCTION(S) WILL BE SENT TO YOUR EMAIL AFTER THE AUCTION ENDS. This property is being sold \u201c AS IS \u201d. It is the bidder\u2019s responsibility to research the site, documents, and permitted uses and zoning regulations, prior to bidding. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. Remember: Your bid is the same as a contract. Please only bid on property you are serious about buying. A winning bid constitutes a legally binding contract. Itasca County reserves the right to block/ban bidders who refuse to pay for land purchased. GENERAL DESCRIPTION Location:\u00a0 27692 COUNTY ROAD 10, BOVEY Tract #:\u00a0 20 Par"
+    }
+  },
+  {
+    "id": "publicsurplus-4151103",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Anoka",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 45.27411,
+      "lng": -93.242723,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4151103",
+    "date_listed": null,
+    "date_closes": "Jan 14, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 20662.23,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "Tax-Forfeit Land - Coon Rapids, MN 23-31-24-41-0037",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY MANAGED BY ANOKA COUNTY Address 834 104th Ave NW, Coon Rapids, MN 55433 Parcel ID 23-31-24-41-0037 Legal Description (for tax purposes only) LOT 10 BLK 2 SHANNON PARK Land Type Residential Estimated Acres .16 This property is being sold \"AS IS\". The county makes no warranty that the land is buildable and is not responsible for determining property lines or boundaries. Transfer of property title shall be in the form of a State Deed, as prescribed by law, to the highest bidder. It is the bidder's responsibility to research the site, documents, and permitted uses and zoning regulations prior to bidding. Suggested resources include: GIS Mapping Application Property Information Public Research Room in the Government Center in Anoka, MN City Offices (inquiries regarding permits, building codes, zoning laws and special assessments) OBLIGATION OF BIDDER Your bid is the same as a contract - only bid on land you are serious about buying. A winning bid constitutes a legally binding contract. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. ACCEPTANCE OF TERMS AND CONDITIONS By submitting a bid, the bidder agrees that the bidder has read, fully understood, and accepted the complete Terms and Conditions of Online Initial Sales, and agrees to pay for, if the bid is accepted, by the dates and times specified. PAYMENT TERMS The buyer\u2019s premium will be visible during the bidding process and added automatically to the total bid price. All bids must be paid in full in the office of the County Auditor. Installment plans are not available. Additional Closing Costs - The following fees are not visible during the bidding process, but will be collected from the winning bidder: State Assurance Fee: 3% of the base sale price State Deed Fee: $25.00 Recording Fee: $46.00 Conservation"
+    }
+  },
+  {
+    "id": "publicsurplus-4151110",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Anoka",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 45.27411,
+      "lng": -93.242723,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4151110",
+    "date_listed": null,
+    "date_closes": "Jan 14, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 250.43,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "Tax-Forfeit Land - Nowthen, MN 35-33-25-44-0009",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY MANAGED BY ANOKA COUNTY Address Unassigned, Nowthen, MN 55303 Parcel ID 35-33-25-44-0009 Legal Description (for tax purposes only) OUTLOT A FORD BROOK ESTATES 5TH ADD Land Type Residential Estimated Acres .32 This property is being sold \"AS IS\". The county makes no warranty that the land is buildable and is not responsible for determining property lines or boundaries. Transfer of property title shall be in the form of a State Deed, as prescribed by law, to the highest bidder. It is the bidder's responsibility to research the site, documents, and permitted uses and zoning regulations prior to bidding. Suggested resources include: GIS Mapping Application Property Information Public Research Room in the Government Center in Anoka, MN City Offices (inquiries regarding permits, building codes, zoning laws and special assessments) OBLIGATION OF BIDDER Your bid is the same as a contract - only bid on land you are serious about buying. A winning bid constitutes a legally binding contract. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. ACCEPTANCE OF TERMS AND CONDITIONS By submitting a bid, the bidder agrees that the bidder has read, fully understood, and accepted the complete Terms and Conditions of Online Initial Sales, and agrees to pay for, if the bid is accepted, by the dates and times specified. PAYMENT TERMS The buyer\u2019s premium will be visible during the bidding process and added automatically to the total bid price. All bids must be paid in full in the office of the County Auditor. Installment plans are not available. Additional Closing Costs - The following fees are not visible during the bidding process, but will be collected from the winning bidder: State Assurance Fee: 3% of the base sale price State Deed Fee: $25.00 Recording Fee: $46.00 Conservation"
+    }
+  },
+  {
+    "id": "publicsurplus-4151111",
+    "source": "public_surplus",
+    "state": "MN",
+    "county": "Anoka",
+    "listing_category": "tax_forfeited_land",
+    "listing_type": {
+      "owner": "state",
+      "phase": "unknown",
+      "notes": "Phase not extractable from category listing page."
+    },
+    "address": null,
+    "parcel_id": null,
+    "coordinates": {
+      "lat": 45.27411,
+      "lng": -93.242723,
+      "precision": "county_centroid"
+    },
+    "listing_url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4151111",
+    "date_listed": null,
+    "date_closes": "Jan 14, 2027 09:00 AM MST",
+    "status": "open",
+    "price": {
+      "current_bid": 37858.06,
+      "minimum_bid": null,
+      "tier1_emv_price": null,
+      "tier2_minimum_price": null,
+      "price_basis": "minimum_bid_only"
+    },
+    "assessed_value": {
+      "emv_total": null,
+      "source": "mn_pending",
+      "lookup_status": "not_yet_attempted"
+    },
+    "buildable": true,
+    "buildability_notes": [],
+    "area_wealth": {
+      "census_acs_median_income": null,
+      "census_tract": null
+    },
+    "raw_source_data": {
+      "title": "Tax-Forfeit Land - Spring Lake Park, MN 01-30-24-42-0068",
+      "description_text": "Description Condition: SEE DESCRIPTION STATE OF MINNESOTA TAX-FORFEITED PROPERTY MANAGED BY ANOKA COUNTY Address 8064 Garfield St NE, Spring Lake Park, MN 55432 Parcel ID 01-30-24-42-0068 Legal Description (for tax purposes only) LOT 26 BLK 2 SPRING LAKE ESTATES Land Type Residential Estimated Acres .30 This property is being sold \"AS IS\". The county makes no warranty that the land is buildable and is not responsible for determining property lines or boundaries. Transfer of property title shall be in the form of a State Deed, as prescribed by law, to the highest bidder. It is the bidder's responsibility to research the site, documents, and permitted uses and zoning regulations prior to bidding. Suggested resources include: GIS Mapping Application Property Information Public Research Room in the Government Center in Anoka, MN City Offices (inquiries regarding permits, building codes, zoning laws and special assessments) OBLIGATION OF BIDDER Your bid is the same as a contract - only bid on land you are serious about buying. A winning bid constitutes a legally binding contract. The failure or omission of any bidder to inspect the site or examine any form, instrument or document shall in no way relieve any bidder from any obligation in respect to their bid. ACCEPTANCE OF TERMS AND CONDITIONS By submitting a bid, the bidder agrees that the bidder has read, fully understood, and accepted the complete Terms and Conditions of Online Initial Sales, and agrees to pay for, if the bid is accepted, by the dates and times specified. PAYMENT TERMS The buyer\u2019s premium will be visible during the bidding process and added automatically to the total bid price. All bids must be paid in full in the office of the County Auditor. Installment plans are not available. Additional Closing Costs - The following fees are not visible during the bidding process, but will be collected from the winning bidder: State Assurance Fee: 3% of the base sale price State Deed Fee: $25.00 Recording Fee: $46."
     }
   },
   {
