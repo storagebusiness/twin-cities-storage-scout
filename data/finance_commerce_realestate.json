@@ -448,22 +448,6 @@
     "matched_executed_by_format": false
   },
   {
-    "mortgagor_name": "Manuel Romero, a single man",
-    "mortgage_amount": 325600.0,
-    "property_address_raw": "6220 2nd Ave S Richfield",
-    "house_number": "6220",
-    "street_name": "2nd",
-    "street_suffix": "Ave",
-    "street_direction": "S",
-    "city": "Richfield",
-    "zip": null,
-    "county": "Hennepin",
-    "auction_date": "12/03/2026",
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4223839",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "William P. Shultheis, single man",
     "mortgage_amount": 54950.0,
     "property_address_raw": "7401 W 101st St, Minneapolis",
@@ -624,22 +608,6 @@
     "matched_executed_by_format": true
   },
   {
-    "mortgagor_name": "Hotel Bloomington 3200 E 81ST, LLC\r\n3. Original",
-    "mortgage_amount": 22113000.0,
-    "property_address_raw": "3200 E 81st St Bloomington",
-    "house_number": "3200",
-    "street_name": "81st",
-    "street_suffix": "St",
-    "street_direction": "E",
-    "city": "Bloomington",
-    "zip": null,
-    "county": "the",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4237553",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "Korto Varnie, unmarried woman",
     "mortgage_amount": 186558.0,
     "property_address_raw": "7200 Perry Ct E Brooklyn Center",
@@ -652,6 +620,22 @@
     "county": "Hennepin",
     "auction_date": null,
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4236738",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Hotel Bloomington 3200 E 81ST, LLC\r\n3. Original",
+    "mortgage_amount": 22113000.0,
+    "property_address_raw": "3200 E 81st St Bloomington",
+    "house_number": "3200",
+    "street_name": "81st",
+    "street_suffix": "St",
+    "street_direction": "E",
+    "city": "Bloomington",
+    "zip": null,
+    "county": "the",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4237553",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
   },
@@ -718,22 +702,6 @@
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4234680",
     "matched_numbered_format": false,
     "matched_executed_by_format": true
-  },
-  {
-    "mortgagor_name": "Hotel Bloomington 3200 E 81ST, LLC\r\n3. Original",
-    "mortgage_amount": 22113000.0,
-    "property_address_raw": "3200 E 81st St Minneapolis",
-    "house_number": "3200",
-    "street_name": "81st",
-    "street_suffix": "St",
-    "street_direction": "E",
-    "city": "Minneapolis",
-    "zip": null,
-    "county": "the",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4234220",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
   },
   {
     "mortgagor_name": "Mark Peterson and Mary Ann Slipka, spouses married to each other",
