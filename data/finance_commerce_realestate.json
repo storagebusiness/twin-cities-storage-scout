@@ -1,5 +1,21 @@
 [
   {
+    "mortgagor_name": "Logan Rader-Gaul an unmarried man",
+    "mortgage_amount": 242915.0,
+    "property_address_raw": "7320 Stewart Dr Eden Prairie",
+    "house_number": "7320",
+    "street_name": "Stewart",
+    "street_suffix": "Dr",
+    "street_direction": "",
+    "city": "Eden Prairie",
+    "zip": null,
+    "county": null,
+    "auction_date": "02/09/2027",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4243333",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Francisco Zamora Guasco and Maria Blanca Bermeo Murusumbay, married to each other",
     "mortgage_amount": 351749.0,
     "property_address_raw": "616 Monroe St NE Minneapolis",
@@ -320,22 +336,6 @@
     "matched_executed_by_format": false
   },
   {
-    "mortgagor_name": "Charles R. Koppy and Christine M. Koppy, husband and wife, as joint tenants",
-    "mortgage_amount": 245000.0,
-    "property_address_raw": "22860 Marie Ave Rogers",
-    "house_number": "22860",
-    "street_name": "Marie",
-    "street_suffix": "Ave",
-    "street_direction": "",
-    "city": "Rogers",
-    "zip": null,
-    "county": null,
-    "auction_date": "01/04/2027",
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4234554",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "David R Southard, an unmarried man",
     "mortgage_amount": 88369.0,
     "property_address_raw": "6120 64th Ave N Brooklyn Park",
@@ -444,6 +444,22 @@
     "county": "Hennepin",
     "auction_date": "12/07/2026",
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4225062",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Chandra L. Donnell Berry, an unmarried person",
+    "mortgage_amount": 118538.0,
+    "property_address_raw": "3255 Thomas Ave N Minneapolis",
+    "house_number": "3255",
+    "street_name": "Thomas",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Minneapolis",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4243300",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
   },
@@ -608,22 +624,6 @@
     "matched_executed_by_format": true
   },
   {
-    "mortgagor_name": "Korto Varnie, unmarried woman",
-    "mortgage_amount": 186558.0,
-    "property_address_raw": "7200 Perry Ct E Brooklyn Center",
-    "house_number": "7200",
-    "street_name": "Perry",
-    "street_suffix": "Ct",
-    "street_direction": "E",
-    "city": "Brooklyn Center",
-    "zip": null,
-    "county": "Hennepin",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4236738",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "Hotel Bloomington 3200 E 81ST, LLC\r\n3. Original",
     "mortgage_amount": 22113000.0,
     "property_address_raw": "3200 E 81st St Bloomington",
@@ -636,6 +636,22 @@
     "county": "the",
     "auction_date": null,
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4237553",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
+    "mortgagor_name": "Korto Varnie, unmarried woman",
+    "mortgage_amount": 186558.0,
+    "property_address_raw": "7200 Perry Ct E Brooklyn Center",
+    "house_number": "7200",
+    "street_name": "Perry",
+    "street_suffix": "Ct",
+    "street_direction": "E",
+    "city": "Brooklyn Center",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4236738",
     "matched_numbered_format": false,
     "matched_executed_by_format": false
   },
@@ -688,18 +704,18 @@
     "matched_executed_by_format": true
   },
   {
-    "mortgagor_name": "and between Mayfield Real Estate Holdings LLC",
-    "mortgage_amount": 730000.0,
-    "property_address_raw": "4601 Lyndale Ave N Minneapolis",
-    "house_number": "4601",
-    "street_name": "Lyndale",
-    "street_suffix": "Ave",
-    "street_direction": "N",
-    "city": "Minneapolis",
+    "mortgagor_name": "Bayside Partners, LLC",
+    "mortgage_amount": 400000.0,
+    "property_address_raw": "20365 Excelsior Blvd Shorewood",
+    "house_number": "20365",
+    "street_name": "Excelsior",
+    "street_suffix": "Blvd",
+    "street_direction": "",
+    "city": "Shorewood",
     "zip": null,
-    "county": "the",
+    "county": "Hennepin",
     "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4234680",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4233828",
     "matched_numbered_format": false,
     "matched_executed_by_format": true
   },
@@ -814,21 +830,5 @@
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4225162",
     "matched_numbered_format": false,
     "matched_executed_by_format": true
-  },
-  {
-    "mortgagor_name": "Matthew Ernst, a single person",
-    "mortgage_amount": 289000.0,
-    "property_address_raw": "3100 Salem Ave S St Louis Park",
-    "house_number": "3100",
-    "street_name": "Salem Ave S",
-    "street_suffix": "St",
-    "street_direction": "",
-    "city": "Louis Park",
-    "zip": null,
-    "county": "Hennepin",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4224271",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
   }
 ]
