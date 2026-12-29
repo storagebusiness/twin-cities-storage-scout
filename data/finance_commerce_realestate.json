@@ -1,5 +1,21 @@
 [
   {
+    "mortgagor_name": "Dat Quoc Tran and Helen Ngo, Husband and Wife",
+    "mortgage_amount": 274714.0,
+    "property_address_raw": "11268 Kingsview Ln N Dayton",
+    "house_number": "11268",
+    "street_name": "Kingsview",
+    "street_suffix": "Ln",
+    "street_direction": "N",
+    "city": "Dayton",
+    "zip": null,
+    "county": null,
+    "auction_date": "02/11/2027",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4243687",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
+  },
+  {
     "mortgagor_name": "Logan Rader-Gaul an unmarried man",
     "mortgage_amount": 242915.0,
     "property_address_raw": "7320 Stewart Dr Eden Prairie",
@@ -320,22 +336,6 @@
     "matched_executed_by_format": false
   },
   {
-    "mortgagor_name": "Keflejesus Tesemma and Tameka Tesemma spouses married to each other",
-    "mortgage_amount": 202400.0,
-    "property_address_raw": "4851 Aldrich Ave N Minneapolis",
-    "house_number": "4851",
-    "street_name": "Aldrich",
-    "street_suffix": "Ave",
-    "street_direction": "N",
-    "city": "Minneapolis",
-    "zip": null,
-    "county": null,
-    "auction_date": "02/08/2027",
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235508",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "David R Southard, an unmarried man",
     "mortgage_amount": 88369.0,
     "property_address_raw": "6120 64th Ave N Brooklyn Park",
@@ -529,6 +529,22 @@
   },
   {
     "mortgagor_name": "Nicholas Capital, Inc.",
+    "mortgage_amount": 168750.0,
+    "property_address_raw": "4301 Knox Ave N Minneapolis",
+    "house_number": "4301",
+    "street_name": "Knox",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Minneapolis",
+    "zip": null,
+    "county": "the",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4239861",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
+  },
+  {
+    "mortgagor_name": "Nicholas Capital, Inc.",
     "mortgage_amount": 262500.0,
     "property_address_raw": "3653 DuPont Ave N Minneapolis",
     "house_number": "3653",
@@ -684,22 +700,6 @@
     "county": "the",
     "auction_date": null,
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4231010",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": true
-  },
-  {
-    "mortgagor_name": "Piper Real Estate Company LLC",
-    "mortgage_amount": 354500.0,
-    "property_address_raw": "1305 7th St W Saint Paul",
-    "house_number": "1305",
-    "street_name": "7th",
-    "street_suffix": "St",
-    "street_direction": "W",
-    "city": "Saint Paul",
-    "zip": null,
-    "county": "Ramsey",
-    "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4228669",
     "matched_numbered_format": false,
     "matched_executed_by_format": true
   },
