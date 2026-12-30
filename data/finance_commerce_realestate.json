@@ -656,6 +656,22 @@
     "matched_executed_by_format": false
   },
   {
+    "mortgagor_name": "and between Mayfield Real Estate Holdings LLC",
+    "mortgage_amount": 730000.0,
+    "property_address_raw": "4601 Lyndale Ave N Minneapolis",
+    "house_number": "4601",
+    "street_name": "Lyndale",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Minneapolis",
+    "zip": null,
+    "county": "the",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4234680",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
+  },
+  {
     "mortgagor_name": "Bayside Partners, LLC",
     "mortgage_amount": 400000.0,
     "property_address_raw": "20365 Excelsior Blvd Shorewood",
@@ -700,6 +716,22 @@
     "county": "the",
     "auction_date": null,
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4231010",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
+  },
+  {
+    "mortgagor_name": "Piper Real Estate Company LLC",
+    "mortgage_amount": 354500.0,
+    "property_address_raw": "1305 7th St W Saint Paul",
+    "house_number": "1305",
+    "street_name": "7th",
+    "street_suffix": "St",
+    "street_direction": "W",
+    "city": "Saint Paul",
+    "zip": null,
+    "county": "Ramsey",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4228669",
     "matched_numbered_format": false,
     "matched_executed_by_format": true
   },
@@ -750,5 +782,21 @@
     "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4227368",
     "matched_numbered_format": false,
     "matched_executed_by_format": true
+  },
+  {
+    "mortgagor_name": "Darrell M. Jacobs, an unmarried person",
+    "mortgage_amount": 137500.0,
+    "property_address_raw": "8101 Ewing Ave N Minneapolis",
+    "house_number": "8101",
+    "street_name": "Ewing",
+    "street_suffix": "Ave",
+    "street_direction": "N",
+    "city": "Minneapolis",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4126015",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": false
   }
 ]
