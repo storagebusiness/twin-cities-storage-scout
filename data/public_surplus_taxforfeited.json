@@ -67,7 +67,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 7301.0,
+      "current_bid": 10099.99,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -112,7 +112,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 7800.0,
+      "current_bid": 7900.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -157,7 +157,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 8850.0,
+      "current_bid": 11850.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -247,7 +247,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 637.52,
+      "current_bid": 660.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
@@ -292,7 +292,7 @@
     "date_closes": "Jan 8, 2027 11:00 AM MST",
     "status": "open",
     "price": {
-      "current_bid": 31100.0,
+      "current_bid": 35400.0,
       "minimum_bid": null,
       "tier1_emv_price": null,
       "tier2_minimum_price": null,
