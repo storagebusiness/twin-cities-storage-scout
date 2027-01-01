@@ -320,22 +320,6 @@
     "matched_executed_by_format": false
   },
   {
-    "mortgagor_name": "Samuel R. Smith and Rachel P. Smith, husband and wife",
-    "mortgage_amount": 265010.0,
-    "property_address_raw": "6815 Dudley Ave N Crystal",
-    "house_number": "6815",
-    "street_name": "Dudley",
-    "street_suffix": "Ave",
-    "street_direction": "N",
-    "city": "Crystal",
-    "zip": null,
-    "county": null,
-    "auction_date": "01/08/2027",
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235827",
-    "matched_numbered_format": false,
-    "matched_executed_by_format": false
-  },
-  {
     "mortgagor_name": "David R Southard, an unmarried man",
     "mortgage_amount": 88369.0,
     "property_address_raw": "6120 64th Ave N Brooklyn Park",
@@ -640,20 +624,36 @@
     "matched_executed_by_format": false
   },
   {
-    "mortgagor_name": "Kelliann H. Woods, a single woman",
-    "mortgage_amount": 221306.0,
-    "property_address_raw": "3815 N 27th Ave Robbinsdale",
-    "house_number": "3815",
-    "street_name": "27th",
+    "mortgagor_name": "Cams Property Holdings LLC",
+    "mortgage_amount": 182000.0,
+    "property_address_raw": "8517 63rd Ave N Brooklyn Park",
+    "house_number": "8517",
+    "street_name": "63rd",
     "street_suffix": "Ave",
     "street_direction": "N",
-    "city": "Robbinsdale",
+    "city": "Brooklyn Park",
     "zip": null,
     "county": "Hennepin",
     "auction_date": null,
-    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235858",
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235040",
     "matched_numbered_format": false,
-    "matched_executed_by_format": false
+    "matched_executed_by_format": true
+  },
+  {
+    "mortgagor_name": "Doug Janes",
+    "mortgage_amount": 79407.0,
+    "property_address_raw": "8424 Wentworth Ave S Bloomington",
+    "house_number": "8424",
+    "street_name": "Wentworth",
+    "street_suffix": "Ave",
+    "street_direction": "S",
+    "city": "Bloomington",
+    "zip": null,
+    "county": "Hennepin",
+    "auction_date": null,
+    "source_url": "https://finance-commerce.com/public-notice/search-detail?indexgroup=real_estate&detail=4235050",
+    "matched_numbered_format": false,
+    "matched_executed_by_format": true
   },
   {
     "mortgagor_name": "and between Mayfield Real Estate Holdings LLC",
